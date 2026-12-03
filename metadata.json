@@ -1,0 +1,8 @@
+{
+  "name": "DramaStream",
+  "description": "Clean dark-mode mobile drama streaming browser for dramadizilerim1.com with popup and ad-redirect blocking, configurable base domain, search, and local watchlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

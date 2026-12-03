@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">DramaStream</string>
+    <string name="nav_browse">Keşfet</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_watchlist">Kayıtlı</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="cd_back">Geri git</string>
+    <string name="cd_forward">İleri git</string>
+    <string name="cd_reload">Sayfayı yenile</string>
+    <string name="cd_stop">Yüklemeyi durdur</string>
+    <string name="cd_home">Ana sayfaya git</string>
+    <string name="cd_bookmark_add">Kayıtlılara ekle</string>
+    <string name="cd_bookmark_remove">Kayıtlılardan kaldır</string>
+    <string name="cd_shield_status">Reklam ve açılır pencere kalkanı durumu</string>
+    <string name="cd_watchlist_banner">Sinema salonu görseli</string>
+    <string name="cd_clear_search">Aramayı temizle</string>
+    <string name="cd_delete_item">Kayıtlılardan kaldır</string>
+
+    <string name="shield_active">Kalkan Açık</string>
+    <string name="shield_paused">Kalkan Kapalı</string>
+    <string name="shield_blocked_count">%1$d engellendi</string>
+    <string name="shield_sheet_title">Açılır Pencere ve Reklam Kalkanı</string>
+    <string name="shield_sheet_subtitle">Açılır pencereler, yeni sekmeler ve site dışı reklam yönlendirmeleri video oynatıcıları etkilemeden otomatik olarak engellenir.</string>
+    <string name="shield_total_blocked">Toplam Engellenen</string>
+    <string name="shield_session_blocked">Bu Oturumda Engellenen</string>
+    <string name="shield_recent_events">Son Engellenen Girişimler</string>
+    <string name="shield_no_events">Bu oturumda henüz açılır pencere veya reklam yönlendirmesi engellenmedi.</string>
+    <string name="shield_clear_log">Geçmişi Temizle</string>
+
+    <string name="offline_title">Sayfa Yüklenemedi</string>
+    <string name="offline_subtitle">İnternet bağlantınızı kontrol edin veya Ayarlar bölümünden aktif site alan adını doğrulayın.</string>
+    <string name="action_retry">Tekrar Dene</string>
+    <string name="action_open_settings">Alan Adı Ayarları</string>
+
+    <string name="search_title">Dizi Ara</string>
+    <string name="search_subtitle">Açılır pencere engellemesi açık şekilde doğrudan aktif site içinde arama yapar.</string>
+    <string name="search_placeholder">Dizi, başlık veya oyuncu ara…</string>
+    <string name="search_button">Ara</string>
+    <string name="search_recent">Son Aramalar</string>
+    <string name="search_clear_recent">Temizle</string>
+    <string name="search_quick_browse">Hızlı Göz At</string>
+    <string name="search_quick_home">Son Çıkanlar</string>
+    <string name="search_quick_turkish">Türkçe Dublaj</string>
+    <string name="search_quick_asian">Kore Dizileri</string>
+    <string name="search_quick_top">Türkçe Altyazı</string>
+
+    <string name="watchlist_title">Kayıtlı Dizilerim</string>
+    <string name="watchlist_subtitle">Kaydettiğiniz dizi ve bölümler cihazınızda hazır tutulur.</string>
+    <string name="watchlist_filter_placeholder">Kayıtlılarda ara…</string>
+    <string name="watchlist_empty_title">Kayıt Listeniz Boş</string>
+    <string name="watchlist_empty_body">Herhangi bir dizi veya bölümü gezerken sağ alttaki Kaydet butonuna dokunarak hızlı erişim için buraya ekleyebilirsiniz.</string>
+    <string name="watchlist_open_browse">Dizilere Göz At</string>
+    <string name="watchlist_saved_count">%1$d kayıt</string>
+    <string name="watchlist_resume">İzle</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_domain_section">Site Alan Adı</string>
+    <string name="settings_domain_label">Aktif Site Alan Adı</string>
+    <string name="settings_domain_helper">dramadizilerim1.com gibi bir alan adı veya tam URL girin. https:// otomatik eklenir ve sondaki fazla eğik çizgiler temizlenir.</string>
+    <string name="settings_domain_normalized_preview">Düzenlenen: %1$s</string>
+    <string name="settings_domain_save">Kaydet ve Yükle</string>
+    <string name="settings_domain_reset">Varsayılana Sıfırla</string>
+    <string name="settings_domain_saved_msg">Site alan adı %1$s olarak güncellendi</string>
+    <string name="settings_domain_reset_msg">Varsayılan alan adına (%1$s) sıfırlandı</string>
+    <string name="settings_domain_error_empty">Lütfen bir web sitesi alan adı veya URL girin.</string>
+    <string name="settings_domain_error_invalid">Geçerli bir http/https alan adı girin (ör. dramadizilerim1.com).</string>
+
+    <string name="settings_shield_section">Reklam ve Açılır Pencere Koruması</string>
+    <string name="settings_shield_toggle_title">Açılır Pencere, Yeni Sekme ve Reklam Yönlendirmelerini Engelle</string>
+    <string name="settings_shield_toggle_desc">window.open, yeni sekme açılır pencereleri ve site dışı reklam yönlendirmelerini engeller.</string>
+    <string name="settings_cosmetic_toggle_title">Boş Reklam Alanlarını Gizle</string>
+    <string name="settings_cosmetic_toggle_desc">Video oynatıcılara dokunmadan güvenli CSS temizliği uygular.</string>
+    <string name="settings_shield_counts">Oturum: %1$d engellendi • Toplam: %2$d engellendi</string>
+
+    <string name="settings_playback_section">Oynatma ve Gezinme</string>
+    <string name="settings_landscape_toggle_title">Tam Ekranda Otomatik Yatay Mod</string>
+    <string name="settings_landscape_toggle_desc">Tam ekran video moduna geçildiğinde ekranı otomatik olarak yatay konuma döndürür.</string>
+    <string name="settings_auto_reel_toggle_title">Bölüm Seçilince Dikey Modu Otomatik Aç</string>
+    <string name="settings_auto_reel_toggle_desc">Bir dizi bölümüne girildiğinde TikTok tarzı dikey oynatıcıyı otomatik başlatır.</string>
+    <string name="settings_clear_cache_title">Önbelleği ve Çerezleri Temizle</string>
+    <string name="settings_clear_cache_desc">Bir oynatıcı başlatılamazsa önbelleğe alınmış web verilerini temizler.</string>
+    <string name="settings_cache_cleared_msg">Web önbelleği ve çerezler temizlendi.</string>
+
+    <string name="toast_added_watchlist">Kayıtlılara eklendi</string>
+    <string name="toast_removed_watchlist">Kayıtlılardan kaldırıldı</string>
+    <string name="toast_blocked_popup">Engellenen açılır pencere / yönlendirme: %1$s</string>
+
+    <string name="browse_save_button">Kaydet</string>
+    <string name="browse_saved_button">Kayıtlı</string>
+    <string name="cd_pull_refresh">Sayfayı yenile</string>
+    <string name="reel_open_button">Dikey İzle</string>
+    <string name="cd_reel_mode">TikTok tarzı dikey bölüm oynatıcısını aç</string>
+    <string name="reel_auto_next">Otomatik</string>
+    <string name="reel_episodes_title">Bölümler</string>
+    <string name="reel_swipe_hint">Yukarı kaydır: Sonraki bölüm</string>
+    <string name="reel_last_episode">Son bölüm</string>
+    <string name="reel_fill">Doldur</string>
+    <string name="reel_fit">Sığdır</string>
+    <string name="reel_mute">Sessiz</string>
+    <string name="reel_unmute">Sesli</string>
+    <string name="reel_native_player">Özel</string>
+    <string name="reel_web_player">Web</string>
+</resources>
